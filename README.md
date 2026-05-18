@@ -55,7 +55,6 @@ orthrus-reproduce/
 已推送至阿里云容器镜像仓库：
 
 ```bash
-docker login --username=zhaokaiy registry.cn-beijing.aliyuncs.com
 docker pull registry.cn-beijing.aliyuncs.com/sadcup/orthrus-benchmark:latest
 ```
 
