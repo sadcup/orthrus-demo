@@ -1,0 +1,23 @@
+services:
+  orthrus:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    runtime: nvidia
+    environment:
+      - NVIDIA_VISIBLE_DEVICES=all
+      - HF_HUB_DISABLE_TELEMETRY=1
+    volumes:
+      - ../results:/app/results
+      - ../models:/app/models:ro
+      - ../scripts:/app/scripts:ro
+      - ../src:/app/src:ro
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              capabilities: [gpu]
+    shm_size: "8g"
+    stdin_open: true
+    tty: true

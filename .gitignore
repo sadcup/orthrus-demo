@@ -1,0 +1,21 @@
+# Dependencies
+.venv/
+__pycache__/
+*.pyc
+
+# Model weights (too large, download via scripts/download_model.py)
+models/model.safetensors
+models/*.safetensors
+models/*.bin
+models/*.pt
+
+# Results (generated)
+results/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
